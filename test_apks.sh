@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
 # Install + launch + screenshot every APK in apks/ on a booted emulator/device.
-# WORKED = installs, launcher activity starts, process stays alive 8s, no FATAL EXCEPTION for package.
+# WORKED = installs, launcher activity starts, process stays alive 12s (WebView load wait), no FATAL EXCEPTION for package.
 set -u
 mkdir -p results/screenshots results/logcat
 SUMMARY=results/SUMMARY.md
-echo "| APK | Package | Install | Launch | Alive 8s | Crash | Verdict |" > "$SUMMARY"
+echo "# Fresh emulator run (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$SUMMARY"
+md5sum apks/*.apk >> "$SUMMARY" 2>/dev/null || true
+echo "| APK | Package | Install | Launch | Alive 12s | Crash | Verdict |" >> "$SUMMARY"
 echo "|---|---|---|---|---|---|---|" >> "$SUMMARY"
 fail=0
 for apk in apks/*.apk; do
@@ -24,7 +26,7 @@ for apk in apks/*.apk; do
   if [ "$inst" = OK ] && [ -n "$pkg" ]; then
     adb shell monkey -p "$pkg" -c android.intent.category.LAUNCHER 1 > "results/${name}-launch.txt" 2>&1 || true
     grep -qi "Events injected: 1" "results/${name}-launch.txt" && launch=OK
-    sleep 8
+    sleep 12
     pid=$(adb shell pidof "$pkg" 2>/dev/null | tr -d '\r')
     [ -n "$pid" ] && alive=YES
     adb exec-out screencap -p > "results/screenshots/${name}.png" 2>/dev/null || true

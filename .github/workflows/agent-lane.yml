@@ -1,0 +1,28 @@
+name: Agent lane pilot (staging, $0)
+on:
+  workflow_dispatch:
+  push:
+    paths: ["agent-lane/**", ".github/workflows/agent-lane.yml"]
+permissions:
+  contents: read
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run agent shard (2 bounded workers, critical DENY, no secrets)
+        run: |
+          python3 agent-lane/shard_worker.py \
+            --shard agent-lane/shards/shard-${{ matrix.shard }}.json \
+            --out bundle-${{ matrix.shard }}.json --concurrency 2
+      - name: Upload result bundle
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-lane-bundle-${{ matrix.shard }}
+          path: bundle-${{ matrix.shard }}.json

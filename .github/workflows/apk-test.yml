@@ -1,0 +1,40 @@
+name: APK test (free emulator)
+on:
+  workflow_dispatch:
+  push:
+    paths: ["apks-b64/**", "test_apks.sh", ".github/workflows/apk-test.yml"]
+jobs:
+  apk-test:
+    runs-on: ubuntu-latest   # standard runner: free/unlimited on public repos; private uses included minutes
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode APKs
+        run: |
+          mkdir -p apks
+          for f in apks-b64/*.apk.b64; do base64 -d "$f" > "apks/$(basename "$f" .b64)"; done
+          ls -l apks
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+      - name: Install, launch, screenshot all APKs
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          profile: pixel_6
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          disable-animations: true
+          script: |
+            export PATH="$ANDROID_SDK_ROOT/build-tools/$(ls $ANDROID_SDK_ROOT/build-tools | sort -V | tail -1):$PATH"
+            chmod +x test_apks.sh
+            ./test_apks.sh
+      - name: Upload screenshots + summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apk-test-results
+          path: results/

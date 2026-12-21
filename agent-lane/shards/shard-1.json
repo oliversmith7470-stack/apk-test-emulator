@@ -1,0 +1,122 @@
+{
+ "shard_id": "gha-shard-1",
+ "lane": "github-actions",
+ "critical_policy": "DENY",
+ "tasks": [
+  {
+   "task_id": "GHAL-008",
+   "agent_def_id": "AGT10K-NEXORA-00297",
+   "project": "NEXORA",
+   "role": "Niche Scout",
+   "tool": "calc",
+   "args": {
+    "expr": "11*15+8"
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "1e889f3b03717136",
+   "payload_hash": "0c03bd935a4e07990ccfeb31c255af28d688397d036f006c64d6d29176561fd5"
+  },
+  {
+   "task_id": "GHAL-009",
+   "agent_def_id": "AGT10K-NOVA-00334",
+   "project": "NOVA",
+   "role": "Storyboard",
+   "tool": "text_stats",
+   "args": {
+    "text": "Agent AGT10K-NOVA-00334 completes staging task 9. Evidence first."
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "de57e9190682a770",
+   "payload_hash": "933ce731f0de22b219c89fd24a59ebfe54b88130c8de64ccd20a9f472b4a3b36"
+  },
+  {
+   "task_id": "GHAL-010",
+   "agent_def_id": "AGT10K-CHINO-00371",
+   "project": "CHINO",
+   "role": "QA Sampler",
+   "tool": "hash_text",
+   "args": {
+    "text": "kemmzy-proof-10-AGT10K-CHINO-00371"
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "c02ecbc9be01192a",
+   "payload_hash": "03573f7dfb833eca8483aaa621bff9444790467b7bebb33829a6b51749314482"
+  },
+  {
+   "task_id": "GHAL-011",
+   "agent_def_id": "AGT10K-CRYPTO-00408",
+   "project": "CRYPTO",
+   "role": "Signal Research",
+   "tool": "checklist",
+   "args": {
+    "items": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "4a5557be3c635a9d",
+   "payload_hash": "75dc12af5bb2247905187327c0b459b3fc883307e269b75dffe0658bd7729e82"
+  },
+  {
+   "task_id": "GHAL-012",
+   "agent_def_id": "AGT10K-ADS-00445",
+   "project": "ADS",
+   "role": "Creative",
+   "tool": "calc",
+   "args": {
+    "expr": "15*19+12"
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "463326e4e7145f5b",
+   "payload_hash": "bd36f1b9bb8e7165eaf405fd2bd0b8c9e4e5b85457d5f2d33781f3773a3bd76d"
+  },
+  {
+   "task_id": "GHAL-013",
+   "agent_def_id": "AGT10K-ZERO-00482",
+   "project": "ZERO",
+   "role": "Download Gatekeeper",
+   "tool": "text_stats",
+   "args": {
+    "text": "Agent AGT10K-ZERO-00482 completes staging task 13. Evidence first."
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "42a8d13a7dc37e68",
+   "payload_hash": "69766e27ed7c39d073bb883467256a755f8e1239e644e4997e90a65fe27257ff"
+  },
+  {
+   "task_id": "GHAL-014",
+   "agent_def_id": "AGT10K-OMNI-00519",
+   "project": "OMNI",
+   "role": "Memory Keeper",
+   "tool": "hash_text",
+   "args": {
+    "text": "kemmzy-proof-14-AGT10K-OMNI-00519"
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "ab1c51e66f3ec7c5",
+   "payload_hash": "47796a7ce620d295f24b8ea462f2f6ab2a7f3855ff98d14a20c96ec83a834198"
+  },
+  {
+   "task_id": "GHAL-015",
+   "agent_def_id": "AGT10K-NEXORA-00556",
+   "project": "NEXORA",
+   "role": "Thumbnail",
+   "tool": "checklist",
+   "args": {
+    "items": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "3280d5cfe7967215",
+   "payload_hash": "7dc5cb12df9dcc3d7d5ed54326dbb61949cb879b0af7fd65503a3add1ee7e4d1"
+  }
+ ],
+ "shard_hash": "33a677938c479574c7634f1505c32d934795c69675e6df96c676f3ad934be52f"
+}

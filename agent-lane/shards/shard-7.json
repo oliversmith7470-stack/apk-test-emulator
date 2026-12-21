@@ -1,0 +1,122 @@
+{
+ "shard_id": "gha-shard-7",
+ "lane": "github-actions",
+ "critical_policy": "DENY",
+ "tasks": [
+  {
+   "task_id": "GHAL-056",
+   "agent_def_id": "AGT10K-OMNI-00073",
+   "project": "OMNI",
+   "role": "Chief of Staff",
+   "tool": "calc",
+   "args": {
+    "expr": "59*63+56"
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "dfd24db0fb4eee71",
+   "payload_hash": "75c23666dad32fd82481d9a2ac446ece4946df5a7978e4f14f8ef51b14ad3e15"
+  },
+  {
+   "task_id": "GHAL-057",
+   "agent_def_id": "AGT10K-NEXORA-00610",
+   "project": "NEXORA",
+   "role": "Competitor",
+   "tool": "text_stats",
+   "args": {
+    "text": "Agent AGT10K-NEXORA-00610 completes staging task 57. Evidence first."
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "141d96ca35fe5a62",
+   "payload_hash": "1cc6bbc9ea524fa5eb172f75057a4228737849468046b978c98307ced1c3a983"
+  },
+  {
+   "task_id": "GHAL-058",
+   "agent_def_id": "AGT10K-NOVA-00147",
+   "project": "NOVA",
+   "role": "Editor",
+   "tool": "hash_text",
+   "args": {
+    "text": "kemmzy-proof-58-AGT10K-NOVA-00147"
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "51a07c0f25c28741",
+   "payload_hash": "7c765910ea9a8e50b8ff399db3de70fd48953284d0f4341005d74a5e40ef9717"
+  },
+  {
+   "task_id": "GHAL-059",
+   "agent_def_id": "AGT10K-CHINO-00884",
+   "project": "CHINO",
+   "role": "Tutor",
+   "tool": "checklist",
+   "args": {
+    "items": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "98714616d9b18ec3",
+   "payload_hash": "0f7a24885098d0a951ad067449142b76119b6be0d52a8b2783d7d9c83f874705"
+  },
+  {
+   "task_id": "GHAL-060",
+   "agent_def_id": "AGT10K-CRYPTO-00021",
+   "project": "CRYPTO",
+   "role": "Adversarial Reviewer",
+   "tool": "calc",
+   "args": {
+    "expr": "63*67+60"
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "c4c39fe5efddca64",
+   "payload_hash": "39ca32975599f3b2b38ed02ff68b6d16c8c1b2d674b4f768f17db9bae40a5539"
+  },
+  {
+   "task_id": "GHAL-061",
+   "agent_def_id": "AGT10K-ADS-00058",
+   "project": "ADS",
+   "role": "Audience",
+   "tool": "text_stats",
+   "args": {
+    "text": "Agent AGT10K-ADS-00058 completes staging task 61. Evidence first."
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "9daf2a1eae496679",
+   "payload_hash": "979622cafe1d00d6f4d91a8e1843cc5f9551cc8b25a27bb7fe6936bb3ebc696f"
+  },
+  {
+   "task_id": "GHAL-062",
+   "agent_def_id": "AGT10K-ZERO-00295",
+   "project": "ZERO",
+   "role": "Rights Verifier",
+   "tool": "hash_text",
+   "args": {
+    "text": "kemmzy-proof-62-AGT10K-ZERO-00295"
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "5c16b09b30708104",
+   "payload_hash": "62ab26bf5c5b5e249c9b7086b477002ad381a7b0910e6bf9c4505566af298adc"
+  },
+  {
+   "task_id": "GHAL-063",
+   "agent_def_id": "AGT10K-OMNI-00332",
+   "project": "OMNI",
+   "role": "Finance Controller",
+   "tool": "checklist",
+   "args": {
+    "items": [
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "work_seconds": 0.6,
+   "idempotency_key": "effb766529666bea",
+   "payload_hash": "1681460798c313958dc1f54b55dd5cb5c9f7ab830307a2fe79c874610e81d10e"
+  }
+ ],
+ "shard_hash": "666aec826b9dd11de2ba3d85247785096242cee762533e19b5906c04259f442d"
+}
